@@ -1764,7 +1764,7 @@ wheels = [
 
 [[package]]
 name = "upgradinatorr"
-version = "0.3.18"
+version = "0.3.19"
 source = { editable = "." }
 dependencies = [
     { name = "aiohttp" },
