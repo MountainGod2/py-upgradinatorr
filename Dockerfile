@@ -24,7 +24,7 @@ RUN --mount=type=cache,target=/root/.cache/uv \
     uv sync --locked --no-dev
 
 # Stage 2: Runtime
-FROM dhi.io/python:3.14-debian12@sha256:447e7b0d895d672bc1cc7254b77a553930db780e1708ac1ca7007b83f183e248
+FROM dhi.io/python:3.14-debian12@sha256:3ccd9e25ccb3d43de57c9009ae053a7c4120ed34f5e024fb112f32a19eb7d9c3
 
 COPY --from=builder /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/
 
