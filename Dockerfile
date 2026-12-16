@@ -1,5 +1,5 @@
 # Stage 1: Builder
-FROM dhi.io/python:3.14-debian12-dev@sha256:0c93a47ebd2e34a628c3125601304d50b73f217578b6c6570efe14b9ff137d32 AS builder
+FROM dhi.io/python:3.14-debian12-dev@sha256:5b6c86f616c98afdfb8969ce570a5f3a8c0f9470d6f655e5ac2230ce702db893 AS builder
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     ca-certificates=20250419~deb12u1 \
