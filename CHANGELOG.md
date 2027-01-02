@@ -1,6 +1,15 @@
 # CHANGELOG
 
 
+## v0.3.20 (2027-01-02)
+
+### Bug Fixes
+
+- **deps**: Update dependency pydantic-settings to v2.17.0
+  ([#289](https://github.com/MountainGod2/py-upgradinatorr/pull/289),
+  [`a726701`](https://github.com/MountainGod2/py-upgradinatorr/commit/a7267016d469ddb07717d7baecfd86110c839a78))
+
+
 ## v0.3.19 (2026-12-04)
 
 ### Bug Fixes
